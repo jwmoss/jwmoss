@@ -2,13 +2,6 @@
 
 I am a husband, a dad, and a platform engineer.
 
-## About me
-
-- 🌱 I focus on AI, infrastructure as code, and DevOps.
-- 🔭 I was a co-organizer of the Research Triangle PowerShell User Group.
-- 💬 Ask me about Terraform, Azure, PowerShell, agents, AI, Databricks, Intune, Entra ID, Microsoft Graph, or FinOps.
-- 🍳 Away from the screen, I smoke briskets and spend time with my family.
-
 ## Projects
 
 - 🆕 [owl](https://github.com/jwmoss/owl) - Ansible playbooks that turn an AMD Strix Halo (Ryzen AI Max+ 395, 128 GB) into a local LLM server: ROCm plus halogen, gufo, Strata, libosmos or Project Maya, with an OpenAI-compatible API.
