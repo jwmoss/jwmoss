@@ -4,8 +4,8 @@ I am a husband, a dad, and a platform engineer.
 
 ## Projects
 
-- 🖥️ [unraidctl](https://github.com/jwmoss/unraidctl) - Go CLI for interacting with the Unraid API on my home server.
 - 🆕 [owl](https://github.com/jwmoss/owl) - Ansible playbooks that turn an AMD Strix Halo (Ryzen AI Max+ 395, 128 GB) into a local LLM server: ROCm plus halogen, gufo, Strata, libosmos or Project Maya, with an OpenAI-compatible API.
+- 🖥️ [unraidctl](https://github.com/jwmoss/unraidctl) - Go CLI for interacting with the Unraid API on my home server.
 - 🆕 [goveetl](https://github.com/jwmoss/goveetl) - Command-line client for Govee cloud, app, and LAN APIs.
 - 🍺 [homebrew-tap](https://github.com/jwmoss/homebrew-tap) - Homebrew tap for my CLIs (`brew tap jwmoss/tap`).
 - 🆕 [roborocli](https://github.com/jwmoss/roborocli) - Command-line client for controlling Roborock robot vacuums.
